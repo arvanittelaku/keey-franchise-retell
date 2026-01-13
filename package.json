@@ -1,0 +1,23 @@
+{
+  "name": "retell-keey-franchise-voice-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "KEEY Franchise Voice Agent Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test:agent": "node scripts/test-agent-behavior-simulation.js",
+    "test:webhook": "node scripts/diagnose-webhook-issue.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "luxon": "^3.4.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

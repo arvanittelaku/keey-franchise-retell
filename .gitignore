@@ -1,0 +1,30 @@
+node_modules/
+.env
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.pcap
+nul
+
+# Temporary analysis documents (keep important ones)
+*_ANALYSIS.md
+*_FIXES.md
+*_TEST*.md
+*_VERIFICATION*.md
+*_READY*.md
+*_GUIDE.md
+*_CHECKLIST.md
+*_PLAN.md
+*_STATUS*.md
+*_RESULTS*.md
+HONEST_CONFIDENCE_ANALYSIS.md
+COMPREHENSIVE_VOICE_AGENT_ANALYSIS.md
+
+# Keep important documentation
+!README.md
+!PRODUCTION_READINESS_GUIDE.md
+!PHONE_NUMBER_AUTO_PROTECTION.md
+!AGENT_PROMPT_FIXES.md
+!COMPREHENSIVE_VERIFICATION_GUIDE.md
+
